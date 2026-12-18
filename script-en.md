@@ -29,3 +29,26 @@
 | 25 | And when we find a better way, test it, and it works, and we want to keep that result, we should turn what we learned into a standard or a work instruction. This is like the PDCA concept: Plan, Do, Check, Act. |
 | 26 | We plan, we do, we check the result, then bring what we learned back to improve it, and set it as the new standard. Then the next cycle of improvement begins. |
 | 27 | That is the structure of ISO 9001 version 2026. Many people think it is very easy, and you should not treat it as difficult either. If you have to work on ISO 9001, come back to this clip and follow the parts that apply to you. Thank you. |
+| 28 | Clause 4. Context of the organization. First, know yourself. |
+| 29 | Clause 5. Leadership. It starts at the top. |
+| 30 | Clause 6. Planning. Think ahead, before something goes wrong. |
+| 31 | Clause 7. Support. Everything the work needs, to keep running. |
+| 32 | Clause 8. Operation. This is where the product is actually made. |
+| 33 | Clause 9. Performance evaluation. How do we know it is working? |
+| 34 | Clause 10. Improvement. When something goes wrong, we get better. |
+| 35 | Remember clause 4. Know your organization, know who depends on you, and write it down clearly. |
+| 36 | Remember clause 5. Leaders own the policy, the culture, and the roles. And roles belong to positions, not to people. |
+| 37 | Remember clause 6. Look at risks and opportunities, set measurable objectives, and plan changes before you make them. |
+| 38 | Remember clause 7. People, infrastructure, and knowledge must be ready, and you only keep the documents you really need. |
+| 39 | Remember clause 8. Plan the work, design for the customer, control outside suppliers, check before release, and isolate anything that is wrong. |
+| 40 | Remember clause 9. Measure customer satisfaction, audit with clear objectives, and let management review all of it. |
+| 41 | Remember clause 10. Fix the problem, find the cause, stop it from coming back, and turn what you learned into a standard. |
+| 42 | Here is a small example. A plant plans to expand, and the neighbors are worried about noise at night. The community is a stakeholder, so the plant writes that expectation down, talks with the neighbors, and changes the night schedule. Nobody forced it to. The organization simply understood its context first. |
+| 43 | Another example. A new quality policy hangs on the wall. But a supervisor skips a check to meet a deadline, and nobody says a word. The policy exists, but the culture does not. In version 2026, leaders show the policy through their actions. They stop the line when quality is at risk, and they thank the people who speak up. |
+| 44 | Let us look at risk in practice. A factory buys one critical part from a single supplier. That is a risk. The plan names the risk, adds a second supplier, and keeps a small safety stock. That is a control measure and a plan, written before any problem shows up. |
+| 45 | Here is a training example. A new operator joins the line on Monday. Before working alone, the operator reads the work instruction, practices beside an experienced colleague, and is checked by the supervisor. The record proves the operator is competent, and that is exactly what clause 7.2 asks for. |
+| 46 | Think about one customer order, from start to finish. The customer asks for a part. We design it. An outside supplier makes one component, following our instructions. We build the product, QC checks it, and then it ships. If QC finds a fault, the part is separated before it can leave. Clause 8 is every one of those steps, under control. |
+| 47 | Here is a simple case. After each delivery, customers answer a short survey. The results show that on-time delivery is slipping. That goes into the internal audit plan, with the objective of finding out why. Then management reviews the findings. Measure, audit, review. |
+| 48 | Let us follow one defect. A batch has a scratched surface. The correction is to set that batch aside. To find the cause, we ask why, again and again, until we reach a worn guide on the machine. The corrective action is to replace the guide and add it to the maintenance checklist, so the same scratch does not come back. |
+| 49 | Before we start, here is how this clip works. We walk through the requirements one clause at a time, from clause 4 to clause 10. Each clause begins with a title card, then the key points, then a real example from everyday work, and ends with one short takeaway. Take your time, and pause whenever you like. |
+| 50 | Let us put it all together. Know your context. Lead from the top. Plan for risk. Support your people. Control the operation. Evaluate the results. And keep improving, round after round. |

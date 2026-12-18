@@ -1,7 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ISO 9001:2026 orientation</title>
-<style>body{margin:0;background:#0f1a2b;color:#fff;font-family:Segoe UI,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;padding:24px}
-h1{font-size:22px;margin:0 0 6px}p{color:#9fb0c8;margin:0 0 16px}video{width:min(100%,1100px);border-radius:10px;background:#000}a{color:#6fb1ff}</style></head><body>
-<h1>ISO 9001:2026 — new-hire orientation</h1><p>7 min 34 s · English narration and captions</p>
-<video controls preload="metadata" poster="web/poster.jpg" src="web/orientation.mp4"></video>
-<p style="margin-top:16px"><a href="https://github.com/Chokylion/iso9001-orientation/releases/latest">Download the full 1080p file</a></p></body></html>
+<style>body{margin:0;background:#0f1a2b;color:#fff;font-family:Segoe UI,Leelawadee UI,Arial,sans-serif;display:flex;flex-direction:column;align-items:center;padding:24px}
+h1{font-size:22px;margin:0 0 6px}p{color:#9fb0c8;margin:0 0 16px}video{width:min(100%,1100px);border-radius:10px;background:#000}a{color:#6fb1ff}
+.tabs{display:flex;gap:10px;margin-bottom:16px}button{background:#1c2b45;color:#fff;border:2px solid #2a4a7a;border-radius:20px;padding:8px 22px;font-size:16px;cursor:pointer}button.on{background:#1f6fd1;border-color:#4aa3ff}</style></head><body>
+<h1>ISO 9001:2026 — new-hire orientation</h1><p id="d">About 15 min · English narration and captions</p>
+<div class="tabs"><button id="en" class="on">English</button><button id="th">ไทย</button></div>
+<video id="v" controls preload="metadata" poster="web/poster.jpg" src="web/orientation-en.mp4"></video>
+<p style="margin-top:16px"><a href="https://github.com/Chokylion/iso9001-orientation/releases/latest">Download the full 1080p files</a></p>
+<script>const v=document.getElementById('v'),d=document.getElementById('d');
+for(const k of ['en','th'])document.getElementById(k).onclick=()=>{v.src='web/orientation-'+k+'.mp4';v.load();d.textContent=k==='en'?'About 15 min · English narration and captions':'ประมาณ 15 นาที · เสียงบรรยายและคำบรรยายภาษาไทย';
+document.getElementById('en').className=k==='en'?'on':'';document.getElementById('th').className=k==='th'?'on':''};</script></body></html>
